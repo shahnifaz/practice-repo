@@ -12,10 +12,9 @@ int main(void) {
     volume = 12 * 10 * 8;
     weight = (volume + 165) / 166;
 
-    // Way 1 to print results
-    printf ("Dimensions: %dx%dx%d\nVolume(cubic inches): %d\nDimensional Weight(pounds): %d\n", height, width, length, volume, weight);
+    printf ("Way 1 to print results:\nDimensions: %dx%dx%d\nVolume(cubic inches): %d\nDimensional Weight(pounds): %d\n", height, width, length, volume, weight);
 
-    // Way 2 to print results
+    printf("\nWay 2 to print results:\n");
     printf ("Dimensions: %dx%dx%d\n", height, width, length);
     printf ("Volume(cubic inches): %d\n", volume);
     printf ("Dimensional Weight(pounds): %d", weight);
